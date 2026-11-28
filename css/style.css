@@ -18,8 +18,22 @@
                 padding: 28px 20px 40px;
                 
             }
-            header,footer{
+            header,nav,footer{
                 grid-column: 1 / -1;
+            }
+            nav {
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                justify-content: center;
+                gap: 50px;
+                padding: 12px 16px;
+                width: fit-content;
+                margin: 0 auto;
+                border: 3px solid #7946E4;
+                border-radius: 10px;
+                border: 3px solid;
+                border-color:#69248B;
             }
             header{
                 background-color: #ECE4FC;
@@ -32,7 +46,7 @@
 
             }
             
-            header,main,aside,footer{
+            header,nav,main,aside,footer{
                 border-radius: 10px;
                 font-weight: bold;
                 font-family: 'Trebuchet MS';
@@ -92,4 +106,81 @@ aside video {
     border: 0;
     background: #000;
 }
-            
+
+.contact-form {
+    grid-column: 1 / -1;
+    width: 100%;
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 24px;
+    background: #ECE4FC;
+    border: 3px solid #7946E4;
+    border-radius: 10px;
+    color: #7946E4;
+    font-family: 'Trebuchet MS';
+}
+
+.contact-form h1 {
+    margin-top: 0;
+}
+
+.contact-form label {
+    display: block;
+    margin: 16px 0 6px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #7946E4;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.contact-form button {
+    margin-top: 16px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 6px;
+    background: #7946E4;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.about-header {
+    padding: 24px;
+    text-align: center;
+}
+
+.about-header h1,
+.about-header p {
+    margin: 8px 0;
+}
+
+.about-header img {
+    width: 100%;
+    max-height: 900px;
+    margin-top: 16px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.about-card {
+    height: auto;
+    min-height: 250px;
+    place-items: start;
+    align-content: start;
+    text-align: left;
+}
+
+.about-card h2,
+.about-card p {
+    margin: 8px 0;
+}
+.about-footer{
+    height:150px;
+}   
+     
