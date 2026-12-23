@@ -1,0 +1,104 @@
+.home-navbar {
+    padding: 0.75rem 1.25rem;
+    border-radius: 1rem;
+    background: linear-gradient(120deg, #352052, #6947a5);
+    box-shadow: 0 12px 30px rgba(53, 32, 82, 0.2);
+}
+
+.home-navbar .navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.home-navbar .navbar-brand::before {
+    width: 0.65rem;
+    height: 0.65rem;
+    border-radius: 50%;
+    background: #d6c3ff;
+    content: "";
+}
+
+.home-navbar .navbar-toggler {
+    padding: 0.45rem 0.65rem;
+    border-color: rgba(255, 255, 255, 0.35);
+    border-radius: 0.75rem;
+}
+
+.home-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(214, 195, 255, 0.35);
+}
+
+.home-navbar .nav-link {
+    margin: 0.15rem 0;
+    padding: 0.55rem 0.85rem;
+    border-radius: 0.65rem;
+    color: rgba(255, 255, 255, 0.78);
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+.home-navbar .nav-link:hover,
+.home-navbar .nav-link:focus,
+.home-navbar .nav-link.active {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+}
+
+.home-navbar .nav-link.disabled {
+    color: rgba(255, 255, 255, 0.42);
+}
+
+.home-navbar-menu {
+    background: linear-gradient(145deg, #352052, #6947a5);
+}
+
+.home-navbar-menu .offcanvas-title {
+    color: #fff;
+    font-weight: 700;
+}
+
+.home-navbar-menu .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+.home-navbar .dropdown-menu {
+    padding: 0.5rem;
+    border: 0;
+    border-radius: 0.85rem;
+    box-shadow: 0 12px 28px rgba(25, 16, 40, 0.2);
+}
+
+.home-navbar .dropdown-item {
+    padding: 0.55rem 0.75rem;
+    border-radius: 0.5rem;
+}
+
+.home-navbar .dropdown-item:hover,
+.home-navbar .dropdown-item:focus {
+    background: #f0e9fb;
+    color: #352052;
+}
+
+.home-navbar .form-control {
+    min-width: 12rem;
+    padding-inline: 1rem;
+    border-color: rgba(255, 255, 255, 0.35);
+    border-radius: 50rem;
+}
+
+@media (max-width: 991.98px) {
+    .home-navbar-menu {
+        width: min(20rem, 85vw);
+    }
+
+    .home-navbar-menu .offcanvas-body {
+        padding-top: 0;
+    }
+
+    .home-navbar .form-control {
+        min-width: 0;
+    }
+}
